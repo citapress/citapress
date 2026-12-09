@@ -6,7 +6,7 @@ import Layout from "../components/layout/layout"
 import Seo from "../components/seo"
 import { resizedImage, responsiveSrcSet } from "../utils/image"
 
-export const CATEGORIES = ["mini-zine", "reading-guide", "extra-content", "other"]
+export const CATEGORIES = ["mini-zine", "reading-guide", "extra-content"]
 const THEMES = ["motherhood", "LGBTQ+", "politics", "religion", "sex-romance", "suspense-gothic", "race", "science-technology", "first-person-narrator", "banned-book", "mental-health"]
 // Placeholder colours used when an item has no cover image yet.
 const PLACEHOLDERS = ["#0000ff", "#ffe500", "#990099"]
@@ -45,6 +45,7 @@ const MiniPublications = ({ data, location, intl }) => {
   return (
     <Layout location={location} title={siteTitle}>
       <h1 className="sr-only">{intl.formatMessage({ id: "mini-publications" })}</h1>
+      <p className="mini-intro">{intl.formatMessage({ id: "mini-publications-intro" })}</p>
       <div className="selectors">
         <div className="main-select">
           <label htmlFor="mini-category" className="sr-only">{intl.formatMessage({ id: "Category" })}</label>
