@@ -602,7 +602,11 @@ td {
 
 .mini-intro {
   margin: 20px 0;
-  max-width: 640px;
+  font-size: 1.1em;
+  @media screen and (min-width: 768px) {
+    font-size: 1.6em;
+    max-width: 100%;
+  }
 }
 
 .selectors {

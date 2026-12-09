@@ -45,7 +45,7 @@ const MiniPublications = ({ data, location, intl }) => {
   return (
     <Layout location={location} title={siteTitle}>
       <h1 className="sr-only">{intl.formatMessage({ id: "mini-publications" })}</h1>
-      <p className="mini-intro">{intl.formatMessage({ id: "mini-publications-intro" })}</p>
+      <p className="mini-intro bluu dotted">{intl.formatMessage({ id: "mini-publications-intro" })}</p>
       <div className="selectors">
         <div className="main-select">
           <label htmlFor="mini-category" className="sr-only">{intl.formatMessage({ id: "Category" })}</label>
